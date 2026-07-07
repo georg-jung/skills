@@ -1,0 +1,19 @@
+{
+  "name": "georgs-skills",
+  "owner": {
+    "name": "Georg Jung"
+  },
+  "description": "Personal Claude Code skills",
+  "plugins": [
+    {
+      "name": "agentic-project-planning",
+      "displayName": "Agentic Project Planning",
+      "description": "Frontier as architect, cheaper implementors, goals with acceptance criteria",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/agentic-project-planning"
+      ]
+    }
+  ]
+}
