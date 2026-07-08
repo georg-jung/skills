@@ -14,6 +14,16 @@
       "skills": [
         "./skills/agentic-project-planning"
       ]
-    }
+    },
+    {
+      "name": "cli-delegation",
+      "displayName": "CLI Delegation",
+      "description": "Delegate implementation to codex or gemini",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/cli-delegation"
+      ]
+    },
   ]
 }
