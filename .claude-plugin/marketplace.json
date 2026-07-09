@@ -24,6 +24,16 @@
       "skills": [
         "./skills/cli-delegation"
       ]
+    },
+    {
+      "name": "backlog-packages",
+      "displayName": "Backlog Packages",
+      "description": "Process github issues in packages -> prompts to subagents",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/backlog-packages"
+      ]
     }
   ]
 }
